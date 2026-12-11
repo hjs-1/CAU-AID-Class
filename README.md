@@ -70,13 +70,11 @@ Predicted Label: Setosa
 - Make sure that `iris.csv` is in the correct directory.
 - Install all required packages before running the program.
 
-
-## Author
-
-Developed by [Ha Jin Seo](https://github.com/hjs-1)
-
-
 ## License
 This project is licensed under the [MIT License](LICENSE).
 
 ---
+
+## Author
+
+Developed by [Ha Jin Seo](https://github.com/hjs-1)
