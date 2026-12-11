@@ -53,6 +53,28 @@ Enter the sepal.length and petal.length for the iris in the format 'sepal_length
 Predicted Label: Virginica
 ```
 
+### Console Interaction
+
+```text
+Enter the number of neighbors (k) for KNN: 5
+Model Accuracy: 0.95
+Balanced Accuracy: 0.96
+Enter the sepal_length and petal_length: 1.5,3.2
+Predicted Label: Setosa
+```
+
+## Notes
+
+- Ensure that the input values are numeric.
+- Follow the correct input format: `value1,value2`.
+- Make sure that `iris.csv` is in the correct directory.
+- Install all required packages before running the program.
+
+
+## Author
+
+Developed by [Ha Jin Seo](https://github.com/hjs-1)
+
 
 ## License
 This project is licensed under the [MIT License](LICENSE).
